@@ -1,5 +1,3 @@
-# Git Commit Message Format
-
 This style guide was adapted from [@slashsbin/styleguide-git-commit-message](https://github.com/slashsbin/styleguide-git-commit-message). Go check out his for more detail for your own project.
 
 
