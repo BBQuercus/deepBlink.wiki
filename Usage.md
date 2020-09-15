@@ -2,7 +2,7 @@ Learn how to use deepBlink using the detailed descriptions below.
 
 ## Contents
 * [📥 Installation](#installation)
-* [⌨️ Inference / prediction](#inference--prediction)
+* [🤔 Inference / prediction](#inference--prediction)
 * [🚋 Training](#training)
 
 ## Installation
@@ -20,5 +20,41 @@ Check if deepBlink is properly installed using `pip show deepblink` or `deepblin
 
 ## Inference / Prediction
 
+Prediction requires two essential components:
+* An image to be predicted
+* A per-trained model. Depending on your specific dataset, you might want to [train your own](#training) or download one of [our pre-trained models]()
+
+To run a model on an image please provide at least both **required parameters**:
+```
+deepblink predict --model MODEL --input INPUT
+```
+In place of the `MODEL` or `INPUT` please provide the absolute or relative path to the model and input respectively (see [here](https://en.wikipedia.org/wiki/Path_(computing)) for more information on paths). Note that `INPUT` can be both a file or folder.
+
+There are several **optional parameters** which might be useful depending on your specific use-case:
+* `--output`: Output file/folder location [default: input location with input-image base name]
+* `--type`: Output file type [options: csv, txt] [default: csv]
+* `--radius`: If given, calculate the integrated intensity in the given radius around each coordinate. Set radius to zero if only the central pixels intensity should be calculated.
+* `--shape`: If given, uses the specified dimension arrangement. Otherwise falls back to defaults. Must be in the format "(x,y,z,t,3)" using the specified characters. Please [read below](#image-shape) to learn more.
+
+#### Image shape
+
+The image shape is defined as how all image dimensions are arranged. Coming from FIJI, this concept isn't really known so we provide a module to easily determine your images shape. If our automated prediction is wrong you can provide your own shape. Please run:
+```
+deepblink check INPUT
+```
+Please provide a single image as input. DeepBlink will then have a look at your image and tell what it predicts. Please carefully read the output and change the `--shape` parameter to `deepblink predict` if the automatic prediction isn't correct.
+
 
 ## Training
+
+There are a lot of of configuration options for training. Because we don't want you to input a mile-long configuration through flags, we will instead use a `config.yaml` file. First, let's generate one with:
+```
+deepblink config
+```
+If you don't like the name `config.yaml`, feel free to change it to your desired name using the `--output` flag.
+
+Opening the configuration file, you will see many tuneable settings. The most important one is the dataset used for training. You can either use your own dataset (click [here]() for details on how to create one) or download one of our benchmark datasets [here](). After changing the path to your dataset, we can go ahead and train using:
+```
+deepblink train --config CONFIG
+```
+If you use a GPU for training, please **don't use** "CUDA_VISIBLE_DEVICES" and instead pass the GPU's number using the `--gpu` flag!
