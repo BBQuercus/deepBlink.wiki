@@ -2,7 +2,7 @@
 
 [🖥️ Usage](https://github.com/BBQuercus/deepBlink/wiki/Usage)
 
-[🖼️ Datasets](https://github.com/BBQuercus/deepBlink/wiki/Benchmarking)
+[🖼️ Datasets](https://github.com/BBQuercus/deepBlink/wiki/Datasets)
 
 [📊 Benchmarking](https://github.com/BBQuercus/deepBlink/wiki/Benchmarking)
 
