@@ -1,6 +1,6 @@
 [🏠 Home](https://github.com/BBQuercus/deepBlink/wiki)
 
-[⌨️ Usage](https://github.com/BBQuercus/deepBlink/wiki/Usage)
+[🖥️ Usage](https://github.com/BBQuercus/deepBlink/wiki/Usage)
 
 [📝 Contributing](https://github.com/BBQuercus/deepBlink/wiki/Contributing)
 
