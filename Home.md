@@ -5,7 +5,7 @@ Here you'll find the information you need to get started with deepBlink. Please 
 | Page | Why go there? |
 |- |- |
 | [🖥️ Usage](https://github.com/BBQuercus/deepBlink/wiki/Usage) | How do I use deepBlink? |
-| [🖼️ Datasets](https://github.com/BBQuercus/deepBlink/wiki/Benchmarking) | How do I create my own dataset or download published ones? |
+| [🖼️ Datasets](https://github.com/BBQuercus/deepBlink/wiki/Datasets) | How do I create my own dataset or download published ones? |
 | [📊 Benchmarking](https://github.com/BBQuercus/deepBlink/wiki/Benchmarking) | Gimme data that deepBlink works well! |
 | [📝 Contributing](https://github.com/BBQuercus/deepBlink/wiki/Contributing) | I want to improve deepBlink! |
 | [❓ Frequently asked Questions](https://github.com/BBQuercus/deepBlink/wiki/faq) | Do I have a question that others might have had before? |
