@@ -44,6 +44,7 @@ Quick explanation on what is going on:
 * The `NAME` is the name of your dataset. The generated file will have the name `NAME.npz`. Feel free to pass in a path to change the saving location.
 * The `INPUT` will take the directory with all images and a `labels` subdirectory (as previously created) by default.
 * If you have a different file structure you can use the `--labels LABELS` flag to customise the path to the labels. The `INPUT` will then only be used as path to the images.
+* Change the ratio of train / validation / test split by using the `--validsplit VALIDSPLIT` or `--testsplit TESTSPLIT` flags. Both are values between 0-1 corresponding to the percentages of images used (e.g. `TESTSPLIT` of 0.2 will use 20% of images for testing). First `TESTSPLIT` will be applied to the entire dataset. Then, `VALIDSPLIT` will be applied to the remaining non-test data (i.e. a `VALSPLIT` of 0.2 is slightly less than 20% depending on the `TESTSPLIT`).
 
 #### Additional insights
-This dataset npz file is nothing else than six numpy arrays bundled together. These arrays are `x_train`, `y_train`, `x_valid`, `y_valid`, `x_test`, `y_test` where `x` denotes the input / images and `y` the ground truth / labels.
+This dataset npz file is nothing else than six numpy arrays bundled together. These arrays are `x_train`, `y_train`, `x_valid`, `y_valid`, `x_test`, `y_test` where `x` denotes the input / images and `y` the ground truth / labels. A npz file can be easily read in python using our `deepblink.io.load_npz` function.
