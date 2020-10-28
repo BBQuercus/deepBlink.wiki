@@ -50,7 +50,7 @@ Now that everything's set up, do the following:
 * Play around with the `Estimated blob diameter` and `Threshold` settings and visualising with `Preview` (1) until most spots have been detected.
 * Falsely detected or not detected spots can be added / removed by hovering over the spot and pressing `A` / `D` respectively. Additionally, spots can be moved using `Space`. Additional commands for editing can be found in Section 3.2 "Creating spots one by one" of the [TrackMate manual](https://imagej.net/File:TrackMate-manual.pdf).
 * Once all desired spots have been detected, export spot coordinates by clicking on the 🔧 wrench icon (2) to open up `Display Options` and `Shift+click` on the `Analysis` (3) button.
-* This should open up a table titled `All Spots statistics`. Save this table using `File>Save As...` or `Command+S`. Make sure to **rename** the file to match the name of the image just labelled. Otherwise images and labels won't match!
+* This should open up a table titled `All Spots statistics`. Save this table using `File>Save As...` or `Command+S` (`control+S` for windows user). Make sure to **rename** the file to match the name of the image just labelled. Otherwise images and labels won't match!
 * Continue these steps for all images and save all labels in the same folder.
 
 <p align="center">
