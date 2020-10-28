@@ -39,7 +39,11 @@ After execution, you should have a `labels` directory inside the select image di
 
 
 ## TrackMate based labelling and export
-Please make sure you have [TrackMate](https://imagej.net/TrackMate) installed before you proceed. Now do the following:
+There are two quick setup steps that have to be done:
+* Install [TrackMate](https://imagej.net/TrackMate).
+* Remove Fiji's default micron scale by opening Set Scale in `Analyze>Set Scale...` and pressing the button `Click to Remove Scale`.
+
+Now that everything's set up, do the following:
 * Open up one image for labelling at a time.
 * Open TrackMate in `Plugins>Tracking>TrackMate`.
 * Follow the dialog prompt until reaching the `Settings for detector` screen.
