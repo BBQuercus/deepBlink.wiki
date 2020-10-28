@@ -39,12 +39,12 @@ After execution, you should have a `labels` directory inside the select image di
 
 
 ## TrackMate based labelling and export
-There are two quick setup steps that have to be done:
+There is one quick setup step that has to be done:
 * Install [TrackMate](https://imagej.net/TrackMate).
-* If images have micro scale, remove it by opening Set Scale in `Analyze>Set Scale...` and pressing the button `Click to Remove Scale`.
 
 Now that everything's set up, do the following:
 * Open up one image for labelling at a time.
+* If image has micron scale, remove it by opening Set Scale in `Analyze>Set Scale...` and pressing the button `Click to Remove Scale`.
 * Open TrackMate in `Plugins>Tracking>TrackMate`.
 * Follow the dialog prompt until reaching the `Settings for detector` screen.
 * Play around with the `Estimated blob diameter` and `Threshold` settings and visualising with `Preview` (1) until most spots have been detected.
