@@ -75,9 +75,9 @@ This style guide was adapted from [@slashsbin/styleguide-git-commit-message](htt
 - Do not end the first line with a period.
 - Total characters of the first line **MUST** be _Less_ than or _Equal_ to **50** characters Long.
 - Use the **present tense** ("Add feature" not "Added feature").
-- Use the **imperative mood** ("Move cursor to..." not "Moves cursor to...").
+- Use the **imperative mood** ("Move the cursor to..." not "Moves cursor to...").
 - Use `<type>` to identify what type of changes introduced in this commit; see below for [list of Emojis](#emojis)
-- If you need more than one keyword or emoji to use, you should probably think twice!. This usually means you need to break this commit into more smaller commits; If thats not the case then separate each emoji with a space.
+- If you need more than one keyword or emoji to use, you should probably think twice!. This usually means you need to break this commit into more smaller commits; If that's not the case then separate each emoji with space.
 
 #### Message Body
 - Includes **motivation** for the change and contrasts with previous behavior.
@@ -99,8 +99,8 @@ This style guide was adapted from [@slashsbin/styleguide-git-commit-message](htt
 #### Notes
 - Use valid [MarkDown](https://daringfireball.net/projects/markdown/basics) format in the `<body>`.
 - All **WIP**(Work In Progress) commits **SHOULD** have the :construction: Emoji.
-- Although **WIP** commits **SHOULD** be avoided for PR's.
-- Referencing Issues by using special keywords like `Fixes` or `Resolves` will mark them as closed automatically! For more  information about automatic issue closing using ketwords see their documentation(linked above).
+- Although **WIP** commits **SHOULD** be avoided for PRs.
+- Referencing Issues by using special keywords like `Fixes` or `Resolves` will mark them as closed automatically! For more information about automatic issue closing using keywords see their documentation(linked above).
 - There is **NO** new-line after the `<footer>`.
 - Every emoji text(`:emoji:`) is counted as one character!.
 
