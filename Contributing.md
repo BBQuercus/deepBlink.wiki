@@ -38,11 +38,10 @@ To set up `deepblink` for local development:
 1. Fork [deepblink](https://github.com/bbquercus/deepblink/) (look for the "Fork" button).
 2. Clone your fork locally: `git clone git@github.com:BBQuercus/deepBlink.git`.
 3. Create a branch for local development with `git checkout -b name-of-your-bugfix-or-feature`. Now you can make your changes locally.
-4. Install the conda development environment with `conda env create -f environment.yml`. Activate it and work as desired.
-5. In case some conda versions are outdated, be sure to update and add them to the PR with `conda env export > environment.yml`.
-6. When you're done making changes run all the checks and docs builder with [tox](https://tox.readthedocs.io/en/latest/install.html) one command: `tox -v`.
-7. Commit your changes once `tox` is happy and push your branch to GitHub.
-8. Submit a [pull request](#pull-request-guidelines) through the GitHub website.
+4. For the development environment all you need is `pip install -e .` and `pip install tox`.
+5. When you're done making changes run all the checks and docs builder with [tox](https://tox.readthedocs.io/en/latest/install.html) one command: `tox`.
+6. Commit your changes once `tox` is happy and push your branch to GitHub.
+7. Submit a [pull request](#pull-request-guidelines) through the GitHub website.
 
 
 ## Pull Request guidelines
