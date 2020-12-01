@@ -53,10 +53,6 @@ Now that everything's set up, do the following:
 * This should open up a table titled `All Spots statistics`. Save this table using `File>Save As...` or `Command+S` (`Control+S` for Windows users). Make sure to **rename** the file to match the name of the image just labelled. Otherwise, images and labels won't match!
 * Continue these steps for all images and save all labels in the same folder.
 
-<p align="center">
-  <img align="center" height="500px" alt="Run Fiji export macro" src="https://i.ibb.co/SRvGbqn/Screenshot-2020-10-28-at-09-24-46.png">
-</p>
-
 Congrats! Most of the work is done. Now all that's left is to create an npz file for training. Follow the instructions below. 
 
 
