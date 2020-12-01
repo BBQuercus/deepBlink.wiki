@@ -5,6 +5,7 @@ Learn how to use deepBlink using the detailed descriptions below.
 * [🤔 Inference / prediction](#inference--prediction)
 * [🚋 Training](#training)
 
+
 ## Installation
 
 To install deepBlink you need a Python installation. There are numerous ways of installing Python. We recommend using [Anaconda](https://docs.anaconda.com/anaconda/install/) or through Python's [official website](https://www.python.org/downloads/).
