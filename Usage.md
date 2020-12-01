@@ -32,9 +32,9 @@ In place of the `MODEL` or `INPUT` please provide the absolute or relative path 
 
 There are several **optional parameters** which might be useful depending on your specific use-case:
 * `--output`: Output file/folder location [default: input location with input-image base name]
-* `--type`: Output file type [options: csv, txt] [default: csv]
 * `--radius`: If given, calculate the integrated intensity in the given radius around each coordinate. Set radius to zero if only the central pixels intensity should be calculated.
 * `--shape`: If given, uses the specified dimension arrangement. Otherwise falls back to defaults. Must be in the format "(x,y,z,t,3)" using the specified characters. Please [read below](#image-shape) to learn more.
+
 
 #### Image shape
 
