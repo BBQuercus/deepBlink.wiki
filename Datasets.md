@@ -60,7 +60,7 @@ Congrats! Most of the work is done. Now all that's left is to create an npz file
 
 Now, we can use deepBlink to convert the raw files into a single npz file ready for usage. Please run:
 ```
-deepblink create --input INPUT --name NAME
+deepblink create --input INPUT --labels LABELS --name NAME
 ```
 A quick explanation of what is going on:
 * The `NAME` is the name of your dataset. The generated file will have the name `NAME.npz`. Feel free to pass in a path to change the saving location.
