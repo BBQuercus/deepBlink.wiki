@@ -60,7 +60,7 @@ Congrats! Most of the work is done. Now all that's left is to create an npz file
 
 Now, we can use deepBlink to convert the raw files into a single npz file ready for usage. Please run:
 ```
-deepblink create --input INPUT --labels LABELS --name NAME
+deepblink create --input INPUT --labels LABELS --name NAME --pixel-size PIXEL_SIZE
 ```
 A quick explanation of what is going on:
 * The `NAME` is the name of your dataset. The generated file will have the name `NAME.npz`. Feel free to pass in a path to change the saving location.
@@ -68,6 +68,9 @@ A quick explanation of what is going on:
 * If you have a different file structure you can use the `--labels LABELS` flag to customize the path to the labels. The `INPUT` will then only be used as path to the images.
 * Change the ratio of train/validation/test split by using the `--validsplit VALIDSPLIT` or `--testsplit TESTSPLIT` flags. Both are values between 0-1 corresponding to the percentages of images used (e.g. `TESTSPLIT` of 0.2 will use 20% of images for testing). First `TESTSPLIT` will be applied to the entire dataset. Then, `VALIDSPLIT` will be applied to the remaining non-test data (i.e. a `VALSPLIT` of 0.2 is slightly less than 20% depending on the `TESTSPLIT`).
 * To resize images uniformly, use the `--size SIZE` flag. Note that for deepBlink to work properly, training images have to be square and a power of two (256, 512, 1024). So we don't train on duplicate images, any crops that would overlap with existing images are ignored. Similarly, all images smaller than the specified size will not be included in the dataset.
+* Depending on the image metadata, deepblink will automatically convert micron labels to pixel based ones. However, you can change this behavior by specifying a pixel-size using the `--pixel-size PIXEL_SIZE` flag. If your labels are already in pixels, just set the `PIXEL_SIZE` to `1`.
 
 #### Additional insights
 This dataset npz file is nothing else than six numpy arrays bundled together. These arrays are `x_train`, `y_train`, `x_valid`, `y_valid`, `x_test`, `y_test` where `x` denotes the input / images and `y` the ground truth / labels. An npz file can be easily read in python using our `deepblink.io.load_npz` function.
+
+You can easily inspect the `npz` file using the `deepblink visualize` submodule. This is explained in more detail [here](https://github.com/BBQuercus/deepBlink/wiki/Usage#visualization).
