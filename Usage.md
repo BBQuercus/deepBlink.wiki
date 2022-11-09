@@ -60,6 +60,8 @@ Note that this will open a `matplotlib` viewer so if you are used to running `de
 deepblink visualize --dataset DATASET --subset SUBSET --index INDEX
 ```
 
+Alternatively, you can use Fiji's `XY coordinates` or any other application of choice to overlay the prediction coordinates with the input image.
+
 
 ## Training
 
@@ -74,3 +76,5 @@ Opening the configuration file, you will see many tuneable settings. The most im
 deepblink train --config CONFIG
 ```
 If you use a GPU for training, please **don't use** "CUDA_VISIBLE_DEVICES" and instead pass the GPU's number using the `--gpu` flag!
+
+If you want to visualize the training beyond the terminal output to get all loss curves and some example images, you can use [Weights and biases](http://wandb.ai). Create a Wandb account, log in using their command line interface and API key, and set the flag `use_wandb` in the configuration file to `True`.
