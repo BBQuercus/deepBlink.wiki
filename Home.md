@@ -4,6 +4,8 @@ Here you'll find the information you need to get started with deepBlink. The fol
 
 <img src="https://github.com/BBQuercus/deepBlink/raw/master/images/overview.png" display="block" margin-left="0px" margin-right="auto" width="60%" alt="Overview of deepBlink in cartoon format">
 
+*Note* there is a new `deepblink visualize` submodule to visualize datasets or predictions. All up-to-date help text can be viewed with `deepblink <submodule> --help`.
+
 Please select your desired topic in the sidebar or down below.
 
 | Page | Why go there? |
