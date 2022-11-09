@@ -24,7 +24,7 @@ Check if deepBlink is properly installed using `pip show deepblink` or `deepblin
 
 Prediction requires two essential components:
 * An image to be predicted
-* A per-trained model. Depending on your specific dataset, you might want to [train your own](#training) or download one of [our pre-trained models]()
+* A per-trained model. Depending on your specific dataset, you might want to [train your own](#training) or download one of our pre-trained models on [figshare](https://figshare.com/articles/software/Download/13220717) or using `deepblink download`.
 
 To run a model on an image please provide at least both **required parameters**:
 ```
@@ -36,6 +36,7 @@ There are several **optional parameters** which might be useful depending on you
 * `--output`: Output file/folder location [default: input location with input-image base name]
 * `--radius`: If given, calculate the integrated intensity in the given radius around each coordinate. Set radius to zero if only the central pixels intensity should be calculated.
 * `--shape`: If given, uses the specified dimension arrangement. Otherwise falls back to defaults. Must be in the format "(x,y,z,t,3)" using the specified characters. Please [read below](#image-shape) to learn more.
+* Check the other parameters `--probability` and `--pixel-size` using the help text `deepblink predict --help`.
 
 
 #### Image shape
@@ -68,7 +69,7 @@ deepblink config
 ```
 If you don't like the name `config.yaml`, feel free to change it to your desired name using the `--output` flag.
 
-Opening the configuration file, you will see many tuneable settings. The most important one is the dataset used for training. You can either use your own dataset (click [here]() for details on how to create one) or download one of our benchmark datasets [here](). After changing the path to your dataset, we can go ahead and train using:
+Opening the configuration file, you will see many tuneable settings. The most important one is the dataset used for training. You can either use your own dataset (click [here](https://github.com/BBQuercus/deepBlink/wiki/Datasets#introduction) for details on how to create one) or download one of our benchmark datasets [here](https://figshare.com/articles/dataset/Datasets/12958037). After changing the path to your dataset, we can go ahead and train using:
 ```
 deepblink train --config CONFIG
 ```
