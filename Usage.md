@@ -71,7 +71,7 @@ deepblink config
 ```
 If you don't like the name `config.yaml`, feel free to change it to your desired name using the `--output` flag.
 
-Opening the configuration file, you will see many tuneable settings. The most important one is the dataset used for training. You can either use your own dataset (click [here](https://github.com/BBQuercus/deepBlink/wiki/Datasets#introduction) for details on how to create one) or download one of our benchmark datasets [here](https://figshare.com/articles/dataset/Datasets/12958037). After changing the path to your dataset, we can go ahead and train using:
+Opening the configuration file, you will see many tuneable settings. The most important one is the dataset used for training. You can either use your own dataset (click [here](https://github.com/BBQuercus/deepBlink/wiki/Datasets#introduction) for details on how to create one) or download one of our benchmark datasets [here](https://figshare.com/articles/dataset/Datasets/12958037). After changing the path to your dataset (`dataset_args`>`name`) and the output path (`savedir`), we can go ahead and train using:
 ```
 deepblink train --config CONFIG
 ```
