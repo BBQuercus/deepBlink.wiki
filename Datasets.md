@@ -53,6 +53,8 @@ Now that everything's set up, do the following:
 * This should open up a table titled `All Spots statistics`. Save this table using `File>Save As...` or `Command+S` (`Control+S` for Windows users). Make sure to **rename** the file to match the name of the image just labelled. Otherwise, images and labels won't match!
 * Continue these steps for all images and save all labels in the same folder.
 
+**Note** TrackMate differs a bit between versions. Newer releases do not require you to `Shift+click` and use `File>Save As...` anymore but have dedicated buttons to make your life easier :).
+
 Congrats! Most of the work is done. Now all that's left is to create an npz file for training. Follow the instructions below. 
 
 
