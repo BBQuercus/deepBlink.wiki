@@ -3,6 +3,7 @@ Learn how to use deepBlink using the detailed descriptions below.
 ## Contents
 * [📥 Installation](#installation)
 * [🤔 Inference / prediction](#inference--prediction)
+* [🌠 Visualize](#visualization)
 * [🚋 Training](#training)
 
 
@@ -10,7 +11,7 @@ Learn how to use deepBlink using the detailed descriptions below.
 
 To install deepBlink you need a Python installation. There are numerous ways of installing Python. We recommend using [Anaconda](https://docs.anaconda.com/anaconda/install/) or through Python's [official website](https://www.python.org/downloads/).
 
-Make sure your Python version has a version number between 3.6 - 3.8. You can check your version with `python -V`. Now you can install deepBlink using Python's packaging manager pip:
+Make sure your Python version has a version number between 3.7 - 3.10. You can check your version with `python -V`. Now you can install deepBlink using Python's packaging manager pip:
 
 ```
 pip install deepblink
@@ -44,6 +45,19 @@ The image shape is defined as how all image dimensions are arranged. Coming from
 deepblink check INPUT
 ```
 Please provide a single image as input. DeepBlink will then have a look at your image and tell what it predicts. Please carefully read the output and change the `--shape` parameter to `deepblink predict` if the automatic prediction isn't correct.
+
+
+## Visualization
+
+To visualize the output from `deepblink predict` or to verify the labels of a dataset if the training didn't go according to plan. You can use the `visualize` submodule. Please run:
+```
+deepblink visualize --image IMAGE --prediction PREDICTION
+```
+
+Note that this will open a `matplotlib` viewer so if you are used to running `deepblink` on a server you might have to install things locally. To visualize a `npz` dataset run:
+```
+deepblink visualize --dataset DATASET --subset SUBSET --index INDEX
+```
 
 
 ## Training
