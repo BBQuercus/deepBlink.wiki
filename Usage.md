@@ -77,4 +77,6 @@ deepblink train --config CONFIG
 ```
 If you use a GPU for training, please **don't use** "CUDA_VISIBLE_DEVICES" and instead pass the GPU's number using the `--gpu` flag!
 
+To use existing models as starting point and only fine-tune on new / slightly different data, one can set the `train_args`>`pre_train` option in the `config.yaml` to a model and train as usual.
+
 If you want to visualize the training beyond the terminal output to get all loss curves and some example images, you can use [Weights and biases](http://wandb.ai). Create a Wandb account, log in using their command line interface and API key, and set the flag `use_wandb` in the configuration file to `True`.
